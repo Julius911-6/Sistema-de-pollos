@@ -1,0 +1,6 @@
+{
+  "name": "Pollo & Refrescos",
+  "description": "Sistema de Punto de Venta (POS) e Inventario para restaurante de pollos y bebidas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
